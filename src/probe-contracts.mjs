@@ -11,7 +11,7 @@ async function maybeCall(contract, name, args = []) {
   try {
     const value = await Promise.race([
       contract[name](...args),
-      new Promise((_, reject) => setTimeout(() => reject(new Error("call timeout")), 8000)),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("call timeout")), 20000)),
     ]);
     if (ethers.BigNumber.isBigNumber(value)) return value.toString();
     if (Array.isArray(value)) {
@@ -36,6 +36,13 @@ async function main() {
       "symbol",
       "totalSupply",
       "owner",
+      "publicLockVersion",
+      "keyPrice",
+      "maxNumberOfKeys",
+      "maxKeysPerAddress",
+      "tokenAddress",
+      "expirationDuration",
+      "onKeyPurchaseHook",
       "contractURI",
       "primarySaleRecipient",
       "saleRecipient",

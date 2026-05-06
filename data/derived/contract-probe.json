@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-05-06T09:01:53.813Z",
+  "fetchedAt": "2026-05-06T10:16:12.873Z",
   "rpcUrl": "https://mainnet.base.org",
   "rows": [
     {
@@ -11,7 +11,7 @@
         "chainId": 8453,
         "explorer": "https://basescan.org"
       },
-      "latestBlock": 45634368,
+      "latestBlock": 45636575,
       "hasCode": true,
       "bytecodeBytes": 2143,
       "reads": {
@@ -19,6 +19,13 @@
         "symbol": "FCRMSUMMIT",
         "totalSupply": "262",
         "owner": "0x1358155a15930f89eBc787a34Eb4ccfd9720bC62",
+        "publicLockVersion": 14,
+        "keyPrice": "200000000",
+        "maxNumberOfKeys": "300",
+        "maxKeysPerAddress": "1",
+        "tokenAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "expirationDuration": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "onKeyPurchaseHook": "0x3b36FfbfF6bC62D3E9f715bbDBabe477018b0c92",
         "contractURI": null,
         "primarySaleRecipient": null,
         "saleRecipient": null,
@@ -36,7 +43,7 @@
         "chainId": 8453,
         "explorer": "https://basescan.org"
       },
-      "latestBlock": 45634368,
+      "latestBlock": 45636575,
       "hasCode": true,
       "bytecodeBytes": 2143,
       "reads": {
@@ -44,6 +51,13 @@
         "symbol": "FCRMBUILDER",
         "totalSupply": "255",
         "owner": "0x1358155a15930f89eBc787a34Eb4ccfd9720bC62",
+        "publicLockVersion": 14,
+        "keyPrice": "0",
+        "maxNumberOfKeys": "150",
+        "maxKeysPerAddress": "1",
+        "tokenAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "expirationDuration": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "onKeyPurchaseHook": "0x3b36FfbfF6bC62D3E9f715bbDBabe477018b0c92",
         "contractURI": null,
         "primarySaleRecipient": null,
         "saleRecipient": null,

@@ -60,6 +60,13 @@ async function main() {
       lines.push(`- symbol(): ${row.reads.symbol ?? "n/a"}`);
       lines.push(`- totalSupply(): ${row.reads.totalSupply ?? "n/a"}`);
       lines.push(`- owner(): ${row.reads.owner ?? "n/a"}`);
+      lines.push(`- publicLockVersion(): ${row.reads.publicLockVersion ?? "n/a"}`);
+      lines.push(`- keyPrice(): ${row.reads.keyPrice ?? "n/a"}`);
+      lines.push(`- maxNumberOfKeys(): ${row.reads.maxNumberOfKeys ?? "n/a"}`);
+      lines.push(`- maxKeysPerAddress(): ${row.reads.maxKeysPerAddress ?? "n/a"}`);
+      lines.push(`- tokenAddress(): ${row.reads.tokenAddress ?? "n/a"}`);
+      lines.push(`- expirationDuration(): ${row.reads.expirationDuration ?? "n/a"}`);
+      lines.push(`- onKeyPurchaseHook(): ${row.reads.onKeyPurchaseHook ?? "n/a"}`);
       lines.push(`- primarySaleRecipient(): ${row.reads.primarySaleRecipient ?? "n/a"}`);
       lines.push(`- saleRecipient(): ${row.reads.saleRecipient ?? "n/a"}`);
       lines.push(`- platformFeeRecipient(): ${row.reads.platformFeeRecipient ?? "n/a"}`);

@@ -1,6 +1,6 @@
 # FarCon Rome Money Trail Report
 
-Generated: 2026-05-06T09:02:07.213Z
+Generated: 2026-05-06T12:33:09.160Z
 
 ## Inputs
 
@@ -19,6 +19,13 @@ Generated: 2026-05-06T09:02:07.213Z
 - symbol(): FCRMSUMMIT
 - totalSupply(): 262
 - owner(): 0x1358155a15930f89eBc787a34Eb4ccfd9720bC62
+- publicLockVersion(): 14
+- keyPrice(): 200000000
+- maxNumberOfKeys(): 300
+- maxKeysPerAddress(): 1
+- tokenAddress(): 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+- expirationDuration(): 115792089237316195423570985008687907853269984665640564039457584007913129639935
+- onKeyPurchaseHook(): 0x3b36FfbfF6bC62D3E9f715bbDBabe477018b0c92
 - primarySaleRecipient(): n/a
 - saleRecipient(): n/a
 - platformFeeRecipient(): n/a
@@ -30,6 +37,13 @@ Generated: 2026-05-06T09:02:07.213Z
 - symbol(): FCRMBUILDER
 - totalSupply(): 255
 - owner(): 0x1358155a15930f89eBc787a34Eb4ccfd9720bC62
+- publicLockVersion(): 14
+- keyPrice(): 0
+- maxNumberOfKeys(): 150
+- maxKeysPerAddress(): 1
+- tokenAddress(): 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+- expirationDuration(): 115792089237316195423570985008687907853269984665640564039457584007913129639935
+- onKeyPurchaseHook(): 0x3b36FfbfF6bC62D3E9f715bbDBabe477018b0c92
 - primarySaleRecipient(): n/a
 - saleRecipient(): n/a
 - platformFeeRecipient(): n/a
