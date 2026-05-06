@@ -1,0 +1,89 @@
+{
+  "fetchedAt": "2026-05-06T09:02:04.062Z",
+  "rows": [
+    {
+      "key": "purple-prop-45",
+      "label": "Purple Prop 45: Funding Artist Participation at FarCon Rome",
+      "expectedAmountEth": "1.0",
+      "txHash": "0x663fd09ec3d5caaf06b3e57dadc3683b855ab674043765a374dcbd3a6bc1e476",
+      "source": "https://nouns.build/dao/base/0x8de71d80ee2c4700bc9d4f8031a2504ca93f7088/vote/45",
+      "chain": {
+        "name": "base",
+        "chainId": 8453,
+        "explorer": "https://basescan.org"
+      },
+      "blockNumber": 44348604,
+      "timestamp": 1775486555,
+      "isoTime": "2026-04-06T14:42:35.000Z",
+      "status": 1,
+      "transaction": {
+        "from": "0x7e37c3a9349227b60503ddb1574a76d10c6bc48e",
+        "to": "0xc43b7a50a448ad9d65283a1819daf3da5cf5d66b",
+        "valueWei": "0",
+        "valueEth": "0.0",
+        "methodSelector": "0x60e69a7b"
+      },
+      "valueCalls": [
+        {
+          "depth": 4,
+          "type": "CALL",
+          "from": "0xd1a84b374fd0b9466c1e99ddce15dc6179c8376a",
+          "to": "0x58f19e55058057b04feae2eea88f90b84b7714eb",
+          "valueWei": "1000000000000000000",
+          "valueEth": "1.0",
+          "inputPrefix": "0x"
+        }
+      ],
+      "usdcTransfers": [],
+      "traceRoot": {
+        "type": "CALL",
+        "from": "0x7e37c3a9349227b60503ddb1574a76d10c6bc48e",
+        "to": "0xc43b7a50a448ad9d65283a1819daf3da5cf5d66b",
+        "value": "0x0",
+        "calls": 1
+      }
+    },
+    {
+      "key": "purple-prop-46",
+      "label": "Purple Prop 46: Purple sponsorship of FarCon Rome media with GM Farcaster",
+      "expectedAmountEth": "2.0",
+      "txHash": "0xc826bca4e9aa60120f5a2a9ab60bbf7b013d8933daa7e9e4997c2cb8d4d174d9",
+      "source": "https://nouns.build/dao/base/0x8de71d80ee2c4700bc9d4f8031a2504ca93f7088/vote/46",
+      "chain": {
+        "name": "base",
+        "chainId": 8453,
+        "explorer": "https://basescan.org"
+      },
+      "blockNumber": 44702951,
+      "timestamp": 1776195249,
+      "isoTime": "2026-04-14T19:34:09.000Z",
+      "status": 1,
+      "transaction": {
+        "from": "0xceed9585854f12f81a0103861b83b995a64ad915",
+        "to": "0xc43b7a50a448ad9d65283a1819daf3da5cf5d66b",
+        "valueWei": "0",
+        "valueEth": "0.0",
+        "methodSelector": "0x60e69a7b"
+      },
+      "valueCalls": [
+        {
+          "depth": 4,
+          "type": "CALL",
+          "from": "0xd1a84b374fd0b9466c1e99ddce15dc6179c8376a",
+          "to": "0x96be08fd17922c525cb6c66f872d1e44f0d07f16",
+          "valueWei": "2000000000000000000",
+          "valueEth": "2.0",
+          "inputPrefix": "0x"
+        }
+      ],
+      "usdcTransfers": [],
+      "traceRoot": {
+        "type": "CALL",
+        "from": "0xceed9585854f12f81a0103861b83b995a64ad915",
+        "to": "0xc43b7a50a448ad9d65283a1819daf3da5cf5d66b",
+        "value": "0x0",
+        "calls": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "fetchedAt": "2026-05-06T09:01:53.813Z",
+  "rpcUrl": "https://mainnet.base.org",
+  "rows": [
+    {
+      "key": "summit",
+      "label": "Tickets for Summit @ FarCon Rome 2026",
+      "address": "0xc9ab9faaa4517a31f410acbc605d57728ce315e0",
+      "chain": {
+        "name": "base",
+        "chainId": 8453,
+        "explorer": "https://basescan.org"
+      },
+      "latestBlock": 45634368,
+      "hasCode": true,
+      "bytecodeBytes": 2143,
+      "reads": {
+        "name": "Tickets for Summit @ FarCon Rome 2026",
+        "symbol": "FCRMSUMMIT",
+        "totalSupply": "262",
+        "owner": "0x1358155a15930f89eBc787a34Eb4ccfd9720bC62",
+        "contractURI": null,
+        "primarySaleRecipient": null,
+        "saleRecipient": null,
+        "platformFeeRecipient": null,
+        "nextTokenIdToMint": null,
+        "getDefaultRoyaltyInfo": null
+      }
+    },
+    {
+      "key": "builders",
+      "label": "Tickets for Builders @ FarCon Rome 2026",
+      "address": "0x6035d75e829197b02136b7c8f54f48e33bde3c08",
+      "chain": {
+        "name": "base",
+        "chainId": 8453,
+        "explorer": "https://basescan.org"
+      },
+      "latestBlock": 45634368,
+      "hasCode": true,
+      "bytecodeBytes": 2143,
+      "reads": {
+        "name": "Tickets for Builders Day @ FarCon Rome 2026",
+        "symbol": "FCRMBUILDER",
+        "totalSupply": "255",
+        "owner": "0x1358155a15930f89eBc787a34Eb4ccfd9720bC62",
+        "contractURI": null,
+        "primarySaleRecipient": null,
+        "saleRecipient": null,
+        "platformFeeRecipient": null,
+        "nextTokenIdToMint": null,
+        "getDefaultRoyaltyInfo": null
+      }
+    }
+  ]
+}

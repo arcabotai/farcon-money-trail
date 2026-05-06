@@ -1,0 +1,78 @@
+{
+  "fetchedAt": "2026-05-06T09:02:04.068Z",
+  "grants": [
+    {
+      "key": "purple-prop-45",
+      "label": "Purple Prop 45: Funding Artist Participation at FarCon Rome",
+      "txHash": "0x663fd09ec3d5caaf06b3e57dadc3683b855ab674043765a374dcbd3a6bc1e476",
+      "expectedAmountEth": "1.0",
+      "status": 1,
+      "blockNumber": 44348604,
+      "isoTime": "2026-04-06T14:42:35.000Z",
+      "valueCalls": [
+        {
+          "depth": 4,
+          "type": "CALL",
+          "from": "0xd1a84b374fd0b9466c1e99ddce15dc6179c8376a",
+          "to": "0x58f19e55058057b04feae2eea88f90b84b7714eb",
+          "valueWei": "1000000000000000000",
+          "valueEth": "1.0",
+          "inputPrefix": "0x"
+        }
+      ],
+      "usdcTransfers": []
+    },
+    {
+      "key": "purple-prop-46",
+      "label": "Purple Prop 46: Purple sponsorship of FarCon Rome media with GM Farcaster",
+      "txHash": "0xc826bca4e9aa60120f5a2a9ab60bbf7b013d8933daa7e9e4997c2cb8d4d174d9",
+      "expectedAmountEth": "2.0",
+      "status": 1,
+      "blockNumber": 44702951,
+      "isoTime": "2026-04-14T19:34:09.000Z",
+      "valueCalls": [
+        {
+          "depth": 4,
+          "type": "CALL",
+          "from": "0xd1a84b374fd0b9466c1e99ddce15dc6179c8376a",
+          "to": "0x96be08fd17922c525cb6c66f872d1e44f0d07f16",
+          "valueWei": "2000000000000000000",
+          "valueEth": "2.0",
+          "inputPrefix": "0x"
+        }
+      ],
+      "usdcTransfers": []
+    }
+  ],
+  "totals": {
+    "ethByRecipient": [
+      {
+        "address": "0x96be08fd17922c525cb6c66f872d1e44f0d07f16",
+        "amountRaw": "2000000000000000000",
+        "amount": "2.0"
+      },
+      {
+        "address": "0x58f19e55058057b04feae2eea88f90b84b7714eb",
+        "amountRaw": "1000000000000000000",
+        "amount": "1.0"
+      }
+    ],
+    "usdcByRecipient": []
+  },
+  "observedRecipientBalances": [
+    {
+      "address": "0x58f19e55058057b04feae2eea88f90b84b7714eb",
+      "ethBalanceWei": "97591584100493797",
+      "ethBalance": "0.097591584100493797",
+      "usdcBalanceRaw": "1090",
+      "usdcBalance": "0.00109"
+    },
+    {
+      "address": "0x96be08fd17922c525cb6c66f872d1e44f0d07f16",
+      "ethBalanceWei": "186358712175575788",
+      "ethBalance": "0.186358712175575788",
+      "usdcBalanceRaw": "43877958",
+      "usdcBalance": "43.877958"
+    }
+  ]
+}
